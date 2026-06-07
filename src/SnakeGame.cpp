@@ -57,10 +57,10 @@ void showHowToPlay()
     cout << "    KONTROL KEYBOARD :\n";
     setColor(7);
     cout << "    -----------------------------------\n";
-    cout << "    W  atau  Panah Atas    -> Gerak ke Atas\n";
-    cout << "    S  atau  Panah Bawah   -> Gerak ke Bawah\n";
-    cout << "    A  atau  Panah Kiri    -> Gerak ke Kiri\n";
-    cout << "    D  atau  Panah Kanan   -> Gerak ke Kanan\n\n";
+    cout << "    W  atau Gerak ke Atas\n";
+    cout << "    S  atau Gerak ke Bawah\n";
+    cout << "    A  atau Gerak ke Kiri\n";
+    cout << "    D  atau Gerak ke Kanan\n\n";
 
     setColor(11);
     cout << "    SIMBOL DALAM GAME :\n";
@@ -334,7 +334,7 @@ void render()
     if (dir == STOP)
     {
         setColor(11);
-        cout << " >> Tekan W/A/S/D atau Arrow Key untuk mulai! <<  ";
+        cout << " >> Tekan W/A/S/D untuk mulai! <<  ";
     }
     else
     {
