@@ -1,3 +1,12 @@
+/*---------------------------------------------------------------------------------------------
+    Nama Program : SnakeGame.cpp
+    Topik Program : Implementasi logika inti game (input loop, update posisi, & render arena).
+    Kelompok : 6
+    Kelas : 2
+    Anggota Kelompok :  1. Daniswara Adika Wijaksono - 2505010030
+                        2. Praja Satya Dzuhri - 2505010026
+                        3. Vidia Febriani - 2505010024
+----------------------------------------------------------------------------------------------*/
 #include "../include/SnakeGame.h"
 #include "../include/Common.h"
 #include "../include/ConsoleUtils.h"

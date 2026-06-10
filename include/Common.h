@@ -1,3 +1,12 @@
+/*---------------------------------------------------------------------------------------------
+    Nama Program : Common.h
+    Topik Program : Deklarasi konstanta game, enum arah, dan variabel global (extern).
+    Kelompok : 6
+    Kelas : 2
+    Anggota Kelompok :  1. Daniswara Adika Wijaksono - 2505010030
+                        2. Praja Satya Dzuhri - 2505010026
+                        3. Vidia Febriani - 2505010024
+----------------------------------------------------------------------------------------------*/
 #ifndef COMMON_H
 #define COMMON_H
 

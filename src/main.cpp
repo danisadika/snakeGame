@@ -1,3 +1,12 @@
+/*---------------------------------------------------------------------------------------------
+    Nama Program : main.cpp
+    Topik Program : Titik masuk utama program (main entry point) dan pengatur menu utama.
+    Kelompok : 6
+    Kelas : 2
+    Anggota Kelompok :  1. Daniswara Adika Wijaksono - 2505010030
+                        2. Praja Satya Dzuhri - 2505010026
+                        3. Vidia Febriani - 2505010024
+----------------------------------------------------------------------------------------------*/
 #include <windows.h>
 #include <conio.h>
 #include "../include/Common.h"
